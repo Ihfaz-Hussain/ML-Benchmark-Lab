@@ -1,0 +1,6 @@
+software,version
+Python,3.13.17
+scikit-learn,1.9.1
+NumPy,2.5.5
+pandas,3.1.2
+SciPy,1.18.1
